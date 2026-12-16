@@ -1,0 +1,9 @@
+# 個人情報・作業メモ（公開しない）
+CLAUDE.md
+AGENTS.md
+
+# clasp のプロジェクト設定（自分の scriptId が入るので公開しない）
+.clasp.json
+
+# Node.js
+node_modules/
